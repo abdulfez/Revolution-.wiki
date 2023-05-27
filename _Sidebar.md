@@ -1,0 +1,1 @@
+Gold is the currency of evil.  Possession creates the energy. 
